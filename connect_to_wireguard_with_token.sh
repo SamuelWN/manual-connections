@@ -161,7 +161,7 @@ PersistentKeepalive = 25
 PublicKey = $(echo "$wireguard_json" | jq -r '.server_key')
 AllowedIPs = 0.0.0.0/0
 Endpoint = ${WG_SERVER_IP}:$(echo "$wireguard_json" | jq -r '.server_port')
-" > ${PIA_CONF_PATH} || exit 1
+" > "${PIA_CONF_PATH}" || exit 1
 echo -e "${green}OK!${nc}"
 
 
